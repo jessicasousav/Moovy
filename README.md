@@ -4,7 +4,7 @@
 
 ## Sobre o projeto
 
-O Moovy é uma aplicação web full stack projetada pela estudante [Jéssica de Sousa Vieira](https://linkedin.com/in/jessica-sousa-vieira) durante o 2º semestre da faculdade de ADS.
+O Moovy é uma aplicação web full stack projetada pela estudante [Jéssica de Sousa Vieira](https://linkedin.com/in/jessica-sousa-vieira) durante a faculdade de ADS.
 
 Ele foi idealizado para o registro e a classificação de filmes assistidos. Cada usuário cria sua conta (com e-mail e senha ou com o Google) e passa a ter seus registros pessoais: pode dar notas em estrelas, escrever sua opinião, montar uma lista de filmes que quer assistir, ver as notas do IMDb e descobrir novos filmes por categorias, como em um serviço de streaming.
 
