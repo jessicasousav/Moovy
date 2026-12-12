@@ -127,6 +127,7 @@ firestore.rules         # regras de segurança do Firestore
 
 O link `https://jessicasousav.github.io/Moovy` corresponde à versão `v1`. A versão atual usa rotas de servidor e não funciona no GitHub Pages. Para publicá-la, use uma plataforma que rode Next.js, como a Vercel.
 
+
 ## Autora
 
 **Jéssica de Sousa Vieira**
