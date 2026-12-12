@@ -125,6 +125,8 @@ firestore.rules         # regras de segurança do Firestore
 - **`main`**: versão atual, em Next.js, com Firebase e integração com as APIs de filmes.
 - **`v1`**: versão anterior do projeto, feita em HTML, CSS e JavaScript, mantida como histórico.
 
+O link `https://jessicasousav.github.io/Moovy` corresponde à versão `v1`. A versão atual usa rotas de servidor e não funciona no GitHub Pages. Para publicá-la, use uma plataforma que rode Next.js, como a Vercel.
+
 ## Autora
 
 **Jéssica de Sousa Vieira**

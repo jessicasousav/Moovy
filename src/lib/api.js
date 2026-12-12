@@ -1,8 +1,5 @@
 // Cliente das APIs: chama /api/movies (servidor), que guarda as chaves TMDB/OMDb.
 async function get(params) {
-  if (process.env.NEXT_PUBLIC_GITHUB_PAGES === "true") {
-    throw new Error("A busca de filmes não está disponível nesta prévia do GitHub Pages.");
-  }
   const r = await fetch("/api/movies?" + new URLSearchParams(params));
   const d = await r.json();
   if (!r.ok) throw new Error(d.error || "Falha ao consultar a API.");
