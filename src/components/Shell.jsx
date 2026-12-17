@@ -13,13 +13,15 @@ export default function Shell({ children }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
 
+  const isHome = path === "/";
+
   useEffect(() => setOpen(false), [path]);
 
   return (
     <>
       <Header onMenu={() => setOpen((o) => !o)} />
 
-      {user ? (
+      {user && !isHome ? (
         <div className="shell">
           <Sidebar
             open={open}
