@@ -1,7 +1,7 @@
 # 🎬 Moovy
 
 > Ranqueie os seus filmes assistidos
-[🔗 Acesse o projeto](https://jessicasousav.github.io/Moovy)
+[🔗 Acesse o projeto](https://moovy-lyart.vercel.app/)
 
 ## Sobre o projeto
 
