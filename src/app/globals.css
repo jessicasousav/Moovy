@@ -210,6 +210,7 @@ main {
   margin-top: auto;
 }
 
+
 .side {
   position: fixed;
   top: 0;
@@ -218,13 +219,20 @@ main {
   z-index: 40;
   width: 260px;
   padding: 20px 14px;
-  overflow: auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   transform: translateX(-102%);
   border-right: 1px solid var(--line);
   background: #0a070cf2;
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   transition: transform 0.3s;
+}
+
+.side::-webkit-scrollbar {
+  display: none;
 }
 
 .side.open {
@@ -1476,17 +1484,24 @@ main > .ov {
     grid-template-columns: 240px minmax(0, 1fr);
   }
 
-  .side {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    width: auto;
-    height: 100vh;
-    transform: none;
-    z-index: 1;
-    background: #0a070c80;
-  }
+.side {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  width: auto;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  transform: none;
+  z-index: 1;
+  background: #0a070c80;
+}
 
+.side::-webkit-scrollbar {
+  display: none;
+}
   .scrim {
     display: none;
   }
