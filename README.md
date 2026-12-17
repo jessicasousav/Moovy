@@ -40,12 +40,13 @@ As telas foram projetadas no Figma e depois construídas em código, com versõe
 
 As chaves da TMDB e da OMDb ficam apenas no servidor, em um Route Handler do Next.js (`src/app/api/movies`), e não são enviadas ao navegador.
 
+<!--
 ## Prévia no GitHub Pages
 
 O workflow publica uma versão estática do app em `https://jessicasousav.github.io/Moovy/`. Essa prévia serve para testar as telas; a busca e os dados de filmes não funcionam porque o GitHub Pages não executa a API do Next.js.
 
 Para ativar o deploy, em **Settings → Pages**, selecione **GitHub Actions** como origem. Para testar autenticação, cadastre os valores `NEXT_PUBLIC_FIREBASE_API_KEY`, `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN`, `NEXT_PUBLIC_FIREBASE_PROJECT_ID` e `NEXT_PUBLIC_FIREBASE_APP_ID` como variáveis do repositório em **Settings → Secrets and variables → Actions → Variables** e adicione `jessicasousav.github.io` aos domínios autorizados do Firebase Authentication.
-
+-->
 
 ## Como rodar o projeto
 
