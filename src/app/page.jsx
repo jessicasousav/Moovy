@@ -1,10 +1,12 @@
 import Link from "next/link";
+import LandingCarousel from "@/components/LandingCarousel";
 
 export default function Landing() {
   return (
     <main className="center">
       <div className="hero center"><h1 className="logo">MOOVY</h1><p>Ranqueie os seus filmes assistidos</p></div>
       <h2>Tenha o controle de todos os seus filmes já assistidos</h2>
+      <LandingCarousel />
       <div className="feat" style={{ width: "100%" }}>
         <div><h3>⭐ Dê suas notas</h3><p>Classifique de 1 a 5 estrelas cada filme que você viu.</p></div>
         <div><h3>✍️ Escreva sua opinião</h3><p>Guarde notas e impressões sobre qualquer filme.</p></div>
