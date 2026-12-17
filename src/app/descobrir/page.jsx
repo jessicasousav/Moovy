@@ -9,6 +9,8 @@ import TrailerModal from "@/components/Trailer";
 import { CATS } from "@/lib/categories";
 import { searchMovies, recommend, details, category } from "@/lib/api";
 
+import { Icon } from "@iconify/react";
+
 // Fileira de categoria: só busca os filmes quando chega perto da tela (carregamento sob demanda).
 function CatRow({ cat, render }) {
   const [items, setItems] = useState(null), ref = useRef(null);
@@ -57,11 +59,19 @@ export default function Descobrir() {
   if (!user) return <main className="empty">Carregando...</main>;
   return (
     <main>
-      <form className="tool" onSubmit={search}><input placeholder="🔍 Buscar filmes para descobrir" value={q} onChange={(e) => setQ(e.target.value)} /><button className="btn sm">Buscar</button></form>
+      <form className="tool" onSubmit={search}><div className="search-input">
+        <Icon icon="lucide:search" width={19} height={19} />
+          <input
+            placeholder="Buscar filmes..."
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+          />
+      </div>
+  <button className="btn sm">Buscar</button></form>
       {msg && <div className="err" style={{ color: "var(--acc)" }}>{msg}</div>}
-      {res && <Carousel id="resultados" title={`Resultados para “${term}”`} icon="🔍" items={res} render={card}
+      {res && <Carousel id="resultados" title={`Resultados para “${term}”`} icon={<Icon icon="lucide:search" width={20} height={20} />} items={res} render={card}
         action={<button className="btn sm ghost" onClick={() => { setRes(null); setQ(""); }}>Limpar busca</button>} />}
-      {recs.filter((m) => !owned.has(m.tmdbId)).length > 0 && <Carousel id="recomendados" title="Recomendados para você" icon="⭐" items={recs.filter((m) => !owned.has(m.tmdbId))} render={card} />}
+      {recs.filter((m) => !owned.has(m.tmdbId)).length > 0 && <Carousel id="recomendados" title="Recomendados para você" icon={<Icon icon="lucide:star" width={20} height={20} />} items={recs.filter((m) => !owned.has(m.tmdbId))} render={card} />}
       {CATS.map((c) => <CatRow key={c.slug} cat={c} render={card} />)}
       {tr && <TrailerModal movie={tr} onClose={() => setTr(null)} />}
       {done && (

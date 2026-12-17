@@ -3,7 +3,7 @@ import LandingCarousel from "@/components/LandingCarousel";
 
 export default function Landing() {
   return (
-    <main className="center">
+    <main className="center landing">
       <div className="hero center"><h1 className="logo">MOOVY</h1><p>Ranqueie os seus filmes assistidos</p></div>
       <h2>Tenha o controle de todos os seus filmes já assistidos</h2>
       <LandingCarousel />

@@ -1,5 +1,6 @@
 "use client";
 import { useRef } from "react";
+import { Icon } from "@iconify/react";
 
 // Uma fileira estilo Netflix: arrasta com mouse/toque, tem setas e volta ao início/fim ao chegar na ponta.
 export default function Carousel({ id, title, icon, items, render, action }) {
@@ -21,7 +22,17 @@ export default function Carousel({ id, title, icon, items, render, action }) {
   const click = (e) => { if (d.current.moved) { e.preventDefault(); e.stopPropagation(); d.current.moved = false; } };
   return (
     <section id={id} className="rowsec">
-      <div className="rowhead"><h2 className="rowtitle">{icon} {title}</h2>{action}</div>
+      <div className="rowhead">
+        <h2 className="rowtitle">
+          {icon && (
+            typeof icon === "string"
+              ? <Icon icon={icon} width={20} height={20} />
+              : icon
+          )}
+          {title}
+        </h2>
+        {action}
+      </div>
       <div className="car">
         {items?.length > 0 && <button className="arr l" onClick={() => go(-1)} aria-label="Anterior">‹</button>}
         <div className="track" ref={ref} onMouseDown={down} onMouseMove={move} onMouseUp={end} onMouseLeave={end} onClickCapture={click}>

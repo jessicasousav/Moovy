@@ -9,6 +9,14 @@ export const viewport = { width: "device-width", initialScale: 1, viewportFit: "
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pt-BR"><body className={font.className}><AuthProvider><Shell>{children}</Shell></AuthProvider></body></html>
+    <html lang="pt-BR">
+      <body className={font.className}>
+        <AuthProvider>
+          <Shell>
+            {children}
+          </Shell>
+        </AuthProvider>
+      </body>
+    </html>
   );
 }
