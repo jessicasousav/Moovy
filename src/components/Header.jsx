@@ -4,13 +4,17 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useAuth } from "@/context/AuthContext";
 
-export default function Header({ onMenu }) {
+export default function Header({ onMenu, showMenu = true }) {
   const { user, logout } = useAuth(), r = useRouter(), [ask, setAsk] = useState(false);
   const out = async () => { setAsk(false); await logout(); r.push("/"); };
   return (
     <>
       <div className="top">
-        {user && <button className="burger" onClick={onMenu} aria-label="Menu">☰</button>}
+        {showMenu && user && (
+      <button className="burger" onClick={onMenu} aria-label="Menu">
+        ☰
+      </button>
+    )}
         <Link href={user ? "/descobrir" : "/"} className="logo">MOOVY</Link>
         <span className="sp" />
         <nav className="acts">

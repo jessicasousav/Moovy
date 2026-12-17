@@ -19,7 +19,10 @@ export default function Shell({ children }) {
 
   return (
     <>
-      <Header onMenu={() => setOpen((o) => !o)} />
+      <Header
+        onMenu={() => setOpen((o) => !o)}
+        showMenu={!!user && !isHome}
+      />
 
       {user && !isHome ? (
         <div className="shell">
