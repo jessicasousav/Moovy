@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-content">
         <div className="footer-brand">
           <Link href="/" className="footer-logo">
-            MOOVY<span>.</span>
+            MOOVY
           </Link>
           <p>
             Seu universo cinematográfico,
